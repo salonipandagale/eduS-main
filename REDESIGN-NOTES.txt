@@ -1,0 +1,17 @@
+eduS website refresh
+
+What changed:
+- Reworked the navbar with a friendlier rounded layout and a first-visit Results spotlight.
+- Updated global typography to DM Sans + Nunito and replaced the cream background treatment with cool white / soft blue.
+- Added a homepage Results preview using existing student result images.
+- Expanded the homepage to include the existing About/course preview, learning approach, Results preview and CTA sections.
+- Removed duplicate React Router routes and connected the existing course detail and not-found pages.
+- Added simple course detail and 404 page components where the uploaded files were empty.
+
+Run locally:
+1. Extract this ZIP.
+2. Open the project folder in VS Code.
+3. Run: npm install
+4. Run: npm run dev
+
+The original assets and content are retained. No student result claims or statistics were invented.
